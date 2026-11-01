@@ -21,8 +21,9 @@ replyByEmail = false
 # mainSections = ["section1", "section2"]
 # robots = ""
 
+disableImageZoom = false
 disableImageOptimization = false
-disableImageOptimizationMD = true
+disableImageOptimizationMD = false
 disableTextInHeader = false
 # backgroundImageWidth = 1200
 
