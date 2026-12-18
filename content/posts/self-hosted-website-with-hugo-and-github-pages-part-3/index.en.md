@@ -79,9 +79,7 @@ For a new setup:
 3. Note the two nameservers assigned to this zone. They can differ between domains, so do not copy someone else’s values.
 4. In Namecheap, open `Domain List` → your domain’s `Manage` → `Nameservers`. Select **Custom DNS**, enter those Cloudflare nameservers, and save.
 
-    ![The domain Manage button in Namecheap](assets/index/file-20251230223414290-1270c56d-b3de-4984-8c0d-3846e51f8917.png)
-
-    *Older example: the domain differs; the Manage button is in the same place.*
+    ![The domain Manage button in Namecheap](assets/index/file-20251230223414290-1270c56d-b3de-4984-8c0d-3846e51f8917.png "Older example: the domain differs; the Manage button is in the same place.")
 5. Wait for Cloudflare to show Active, then manage records in the zone’s `DNS` → `Records`.
 
 If DNSSEC is already enabled, follow [Cloudflare’s full setup instructions](https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/) to handle the old DS record before switching nameservers, then configure the new DNSSEC setup afterward. An old DS record that does not match the new DNS can prevent the entire domain from resolving. See [Namecheap’s nameserver instructions](https://www.namecheap.com/support/knowledgebase/article.aspx/767/10/how-to-change-dns-for-a-domain/) for its interface.
@@ -98,9 +96,7 @@ blog.yungwei.com
 
 Enter only the hostname, without `https://` or `/Weisblog/`. Save it. A pending DNS check is expected at this point because we have not created the record yet. GitHub recommends adding the domain in Pages before pointing DNS to it. You can also [verify ownership at the account level](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages) first; that is separate from routing the site below.
 
-![The Custom domain field in GitHub Pages](assets/index/file-20251230224922307-6cdd8b8e-5782-4170-96fc-3b8facd4315c.png)
-
-*Older example: the repo and domain differ; the Custom domain field is in the same place.*
+![The Custom domain field in GitHub Pages](assets/index/file-20251230224922307-6cdd8b8e-5782-4170-96fc-3b8facd4315c.png "Older example: the repo and domain differ; the Custom domain field is in the same place.")
 
 ### Add the CNAME in Cloudflare
 
@@ -158,9 +154,7 @@ With manual deployment, rebuild and sync as described in Method 1 of Part 2 befo
 
 Back in Pages, wait for the DNS check and certificate provisioning, then enable **Enforce HTTPS**. GitHub Pages provides free HTTPS using [Let’s Encrypt](https://letsencrypt.org/) certificates. DNS and certificate issuance may take time, so the HTTPS option may not be available immediately.
 
-![The Enforce HTTPS option in GitHub Pages](assets/index/file-20251230225104613-90cd05df-2bae-461a-bc04-49e6bb521963.png)
-
-*The Enforce HTTPS checkbox in the original example.*
+![The Enforce HTTPS option in GitHub Pages](assets/index/file-20251230225104613-90cd05df-2bae-461a-bc04-49e6bb521963.png "The Enforce HTTPS checkbox in the original example.")
 
 If it remains unavailable, check the CNAME Target, gray-cloud status, the Pages domain, and [GitHub’s HTTPS troubleshooting instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https). Do not repeatedly remove and re-add settings just because they have not taken effect yet.
 
