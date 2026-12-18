@@ -118,7 +118,7 @@ If `git remote -v` already lists `origin`, check its destination. Skip `remote a
 
 Open the `Weisblog` repo’s `Settings` → `Pages` → `Build and deployment` and set Source to **GitHub Actions**. There is no need to run Jekyll first or expect an initial failure as part of setup.
 
-![Select the GitHub Pages source](assets/index/file-20251229223057206-47cbf2df-95a4-4a52-ac49-bc1277d5830e.png "Older example: the repo name differs; select GitHub Actions here.")
+![Select the GitHub Pages source](assets/index/file-20251229223057206-47cbf2df-95a4-4a52-ac49-bc1277d5830e.png "Select GitHub Actions as the source (the screenshot shows the old repository name).")
 
 Create the workflow file in your local `Weisblog/`:
 

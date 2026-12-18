@@ -35,7 +35,7 @@ GA4 可以看流量來源、瀏覽頁面與互動事件。先到 [Google Analyti
 3. 編輯串流詳細資料，網站網址使用 `https://blog.yungwei.com/`，串流名稱可改成 `Was Wei weiß`。
 4. 記下同一份串流的評估 ID（Measurement ID），格式是 `G-XXXXXXXXXX`；Hugo 也繼續使用這組 ID。
 
-![GA4 串流詳細資料中的評估 ID](assets/index/file-20260105222421003-dda13e25-772a-4e2b-9a10-90c15a822f69.png "舊畫面：網域與串流名稱不同，評估 ID 在右上角。")
+![GA4 串流詳細資料中的評估 ID](assets/index/file-20260105222421003-dda13e25-772a-4e2b-9a10-90c15a822f69.png "評估 ID 在右上角（截圖中的網域與串流名稱為舊設定）。")
 
 資源與串流名稱是辨識用的文字，真正接收事件的是安裝在網站上的 ID。改後台網址不會替網站自動裝好追蹤碼。串流修改位置可對照 [Google 官方說明](https://support.google.com/analytics/answer/9304776?hl=zh-Hant)。
 
@@ -53,7 +53,7 @@ GA4 可以看流量來源、瀏覽頁面與互動事件。先到 [Google Analyti
 | 串流名稱 | `Was Wei weiß` |
 | 評估 ID | 使用系統提供的 `G-...`，不要照抄文章的佔位值 |
 
-![GA4 網站網址與串流名稱欄位](assets/index/file-20260105222346201-a6b2d8c4-1c79-47dc-9a41-f397b28eca9a.png "舊畫面：網址與串流名稱不同，請填自己的正式網址。")
+![GA4 網站網址與串流名稱欄位](assets/index/file-20260105222346201-a6b2d8c4-1c79-47dc-9a41-f397b28eca9a.png "在網站網址欄填入自己的正式網址（截圖中的網址與串流名稱為舊設定）。")
 
 我當初直接拿網站網域當 property 名稱，也可以；名稱不需要跟網址綁死。原本就有帳戶的話，也不用為了每個網站重建帳戶。
 
@@ -144,11 +144,11 @@ Search Console 也先找既有資源，但它的邊界跟 GA4 不同。GA4 可�
 
 有 DNS 管理權限、想涵蓋整個網域時，新增 Domain 資源 `yungwei.com`，不含協定與路徑。若只想看部落格，也可以用 URL-prefix `https://blog.yungwei.com/`；仍使用 GitHub 預設 project site 的讀者，填 `https://<username>.github.io/Weisblog/`。
 
-![Search Console 的兩種資源選項](assets/index/file-20260110162042342-0793a88a-eaa0-472c-97bf-294a6c15b665.png "舊畫面：網域不同，兩種資源的選擇位置相同。")
+![Search Console 的兩種資源選項](assets/index/file-20260110162042342-0793a88a-eaa0-472c-97bf-294a6c15b665.png "選擇「網域」或「網址前置字元」資源（截圖使用舊網域）。")
 
 我先前使用自訂網域時採用 DNS 驗證。以 `yungwei.com` 的 Domain 資源為例，複製 Google 提供的驗證字串，到 **Cloudflare 的 `yungwei.com` zone** 新增：
 
-![Search Console 提供的 TXT 驗證值](assets/index/file-20260110163755417-89196275-f37a-45e0-88f9-683606122229.png "舊畫面：網域及 DNS 業者不同，TXT 值請複製自己的。")
+![Search Console 提供的 TXT 驗證值](assets/index/file-20260110163755417-89196275-f37a-45e0-88f9-683606122229.png "複製 Search Console 為你的網域提供的 TXT 驗證值（截圖使用舊網域與 DNS 業者）。")
 
 | 欄位 | 填寫內容 |
 | --- | --- |
@@ -178,13 +178,13 @@ URL-prefix 可以使用 HTML tag、檔案或符合條件的 GA 等驗證方式�
 
 到涵蓋新網址的 Search Console 資源，開啟「Sitemap」，填入完整 sitemap 網址並提交。看後續讀取狀態與錯誤，多語的子 sitemap 也要能正常讀取。
 
-![Search Console 的 Sitemap 提交欄位](assets/index/file-20260110165207540-e1fe56ea-0ee8-475d-a086-901e9b9cbfe4.png "舊畫面：網域不同，提交欄位請填新站 sitemap 網址。")
+![Search Console 的 Sitemap 提交欄位](assets/index/file-20260110165207540-e1fe56ea-0ee8-475d-a086-901e9b9cbfe4.png "在提交欄位填入新站的 sitemap 網址（截圖使用舊網域）。")
 
 Google 說明 [sitemap 有助於發現網址，但不保證抓取或建立索引](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview)。提交成功表示 Google 能處理這份清單，不能直接當成每篇文章都已收錄。
 
 想檢查特定文章時，使用「網址審查」貼入正式文章網址，查看 Google 已知的索引狀態；需要時可測試線上網址、要求建立索引。剛上線的內容可能要等一段時間，沒有固定完成期限。
 
-![Search Console 的網址審查與要求建立索引](assets/index/file-20260110171334688-507addf1-cd04-490c-b7ae-acc09b889847.png "舊畫面：網址不同，改貼要檢查的正式文章網址。")
+![Search Console 的網址審查與要求建立索引](assets/index/file-20260110171334688-507addf1-cd04-490c-b7ae-acc09b889847.png "貼上要檢查的正式文章網址（截圖使用舊網址）。")
 
 你也可以在 Google 試搜：
 

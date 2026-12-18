@@ -118,7 +118,7 @@ git push -u origin main
 
 回到 `Weisblog` Repo → `Settings` → `Pages` → `Build and deployment`，把 Source 選成 **GitHub Actions**。不需要先讓 Jekyll 跑一次，也不必把首次失敗當作正常步驟。
 
-![GitHub Pages Source 選擇](assets/index/file-20251229223057206-47cbf2df-95a4-4a52-ac49-bc1277d5830e.png "舊畫面：Repo 名稱不同，這裡選 GitHub Actions。")
+![GitHub Pages Source 選擇](assets/index/file-20251229223057206-47cbf2df-95a4-4a52-ac49-bc1277d5830e.png "Source 選 GitHub Actions（截圖中的 Repo 名稱為舊名）。")
 
 在本地 `Weisblog/` 建立流程檔：
 

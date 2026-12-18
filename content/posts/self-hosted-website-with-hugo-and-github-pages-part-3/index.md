@@ -79,7 +79,7 @@ tags:
 3. 記下 Cloudflare 分配給這個 zone 的兩個 nameserver，每個網域分到的值可能不同，不要照抄別人的。
 4. 到 Namecheap → `Domain List` → 該網域的 `Manage` → `Nameservers`，選 **Custom DNS**，填入那兩個 Cloudflare nameserver 後儲存。
 
-    ![Namecheap 網域的 Manage 入口](assets/index/file-20251230223414290-1270c56d-b3de-4984-8c0d-3846e51f8917.png "舊畫面：網域名稱不同，Manage 入口相同。")
+    ![Namecheap 網域的 Manage 入口](assets/index/file-20251230223414290-1270c56d-b3de-4984-8c0d-3846e51f8917.png "在 Namecheap 的網域清單點選 Manage（截圖使用舊網域）。")
 5. 等 Cloudflare 顯示 Active，再到這個 zone 的 `DNS` → `Records` 管理記錄。
 
 若原先已啟用 DNSSEC，更換 nameserver 前先依 [Cloudflare 完整設定說明](https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/) 處理舊 DS 記錄，切換完成後再設定新的 DNSSEC；舊 DS 與新 DNS 不相符，可能讓整個網域無法解析。Namecheap 的介面位置可對照[官方 nameserver 說明](https://www.namecheap.com/support/knowledgebase/article.aspx/767/10/how-to-change-dns-for-a-domain/)。
@@ -96,7 +96,7 @@ blog.yungwei.com
 
 這裡只填主機名稱，不加 `https://`，也不加 `/Weisblog/`。儲存後 DNS 檢查暫時尚未通過沒關係，接下來才建立對應記錄。GitHub 建議先在 Pages 加入網域，再讓 DNS 指過去；也可依[官方說明](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages)先做帳號層級的網域驗證，與下面的網站路由設定分開處理。
 
-![GitHub Pages 的 Custom domain 欄位](assets/index/file-20251230224922307-6cdd8b8e-5782-4170-96fc-3b8facd4315c.png "舊畫面：Repo 與網域不同，Custom domain 欄位位置相同。")
+![GitHub Pages 的 Custom domain 欄位](assets/index/file-20251230224922307-6cdd8b8e-5782-4170-96fc-3b8facd4315c.png "在 Custom domain 欄位填入正式網域（截圖使用舊 Repo 名稱與網域）。")
 
 ### 到 Cloudflare 新增 CNAME
 
